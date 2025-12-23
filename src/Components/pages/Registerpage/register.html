@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account Page</title>
+  <link rel="stylesheet" href="./register.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Create Account</h2>
+    <div>
+      <form id="registerForm">
+      <input type="text" id="regName" placeholder="Full Name" required>
+      <input type="email" id="regEmail" placeholder="Email" required>
+      <input type="password" id="regPassword" placeholder="Password" required>
+      </div>
+      <div class="button-row">
+        <button type="submit" class="btn primary">Create</button>
+        <button type="button" id="clearBtn" class="btn">Clear All</button>
+      </div>
+    </form>
+    <p class="note">
+      Already have an account? <a href="login.html">Back to Login</a>
+    </p>
+    <p id="regMsg" class="msg"></p>
+  </div>
+
+  <script src="./register.js"></script>
+</body>
+</html>

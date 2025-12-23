@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #b8ceea;
+  color: #333;
+}
+
+.login-container {
+  width: 350px;
+  background: #fff;
+  padding: 30px;
+  margin: 100px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  background: #ccc;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #2563eb;
+  color: white;
+}
+
+.note {
+  font-size: 14px;
+}
+
+.msg {
+  margin-top: 10px;
+}
